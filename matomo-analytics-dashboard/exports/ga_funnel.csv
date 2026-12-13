@@ -1,15 +1,15 @@
 ﻿Evento;Ocorrências;Usuários
-first_open;6981;6849
-session_start;134675;42971
-screen_view;269968;27066
-user_engagement;313641;37241
-erro_interno;456019;37745
-use_feature;151631;23514
-click;29457;10431
-os_update;10972;10448
-app_update;4004;3988
-app_remove;2745;2700
-app_exception;215;211
-app_clear_data;25;22
-;0;165
-(not set);0;4624
+first_open;6849;6722
+session_start;133109;42632
+screen_view;267247;26910
+user_engagement;309189;36797
+erro_interno;450701;37358
+use_feature;149380;23351
+click;29177;10380
+os_update;10885;10388
+app_update;3908;3894
+app_remove;2725;2682
+app_exception;213;209
+app_clear_data;28;25
+;0;102
+(not set);0;4580
